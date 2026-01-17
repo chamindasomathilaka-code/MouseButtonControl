@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "MouseButtonControl.Core/1.0.0": {
+        "dependencies": {
+          "MouseButtonControl.Models": "1.0.0"
+        },
+        "runtime": {
+          "MouseButtonControl.Core.dll": {}
+        }
+      },
+      "MouseButtonControl.Models/1.0.0": {
+        "runtime": {
+          "MouseButtonControl.Models.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MouseButtonControl.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MouseButtonControl.Models/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

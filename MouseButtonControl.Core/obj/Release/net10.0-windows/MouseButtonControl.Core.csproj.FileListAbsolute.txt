@@ -1,0 +1,15 @@
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\bin\Release\net10.0-windows\MouseButtonControl.Core.deps.json
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\bin\Release\net10.0-windows\MouseButtonControl.Core.dll
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\bin\Release\net10.0-windows\MouseButtonControl.Core.pdb
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\bin\Release\net10.0-windows\MouseButtonControl.Models.dll
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\bin\Release\net10.0-windows\MouseButtonControl.Models.pdb
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.csproj.AssemblyReference.cache
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.AssemblyInfoInputs.cache
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.AssemblyInfo.cs
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.csproj.CoreCompileInputs.cache
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseBut.7F053ABE.Up2Date
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.dll
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\refint\MouseButtonControl.Core.dll
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\MouseButtonControl.Core.pdb
+C:\code\Experiment\MouseButtonControl\MouseButtonControl.Core\obj\Release\net10.0-windows\ref\MouseButtonControl.Core.dll

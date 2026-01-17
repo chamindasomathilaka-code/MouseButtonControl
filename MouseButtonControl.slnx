@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MouseButtonControl.Core/MouseButtonControl.Core.csproj" />
+  <Project Path="MouseButtonControl.Models/MouseButtonControl.Models.csproj" />
+  <Project Path="MouseButtonControl.UI/MouseButtonControl.UI.csproj" />
+</Solution>

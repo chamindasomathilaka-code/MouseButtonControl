@@ -1,0 +1,4 @@
+C:\code\Experiment\MouseButtonControl\publish2\MouseButtonControl.pdb
+C:\code\Experiment\MouseButtonControl\publish2\MouseButtonControl.Core.pdb
+C:\code\Experiment\MouseButtonControl\publish2\MouseButtonControl.Models.pdb
+C:\code\Experiment\MouseButtonControl\publish2\MouseButtonControl.exe
